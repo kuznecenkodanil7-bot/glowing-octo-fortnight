@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "standardfabric",
+  "version": "${version}",
+  "name": "Standard Fabric 1.21.11",
+  "description": "Standard clean Fabric mod template for Minecraft 1.21.11.",
+  "authors": [
+    "RaidMine"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/standardfabric/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.raidmine.standardfabric.StandardFabricMod"
+    ],
+    "client": [
+      "ru.raidmine.standardfabric.client.StandardFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
